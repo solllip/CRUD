@@ -1,0 +1,66 @@
+.btn-invest {
+    background-color: #f65a46;
+    border-color: #f65a46;
+    color: #fff;
+}
+
+.btn-invest:hover {
+    background-color: #e14e3c;
+    border-color: #e14e3c;
+    color: #fff;
+}
+
+/* ACTIVE */
+.app-sidebar-menu-primary.menu .menu-link.active .menu-title {
+    color: #ff6550 !important;
+}
+
+/* HOVER */
+.app-sidebar-menu-primary.menu .menu-link:hover .menu-title {
+    color: #ff6550 !important;
+}
+
+/* FONDO ACTIVE */
+.app-sidebar-menu-primary.menu .menu-link.active {
+    background-color: rgba(255, 101, 80, 0.1) !important;
+}
+
+/* ICONOS */
+.app-sidebar-menu-primary.menu .menu-link.active .menu-icon i,
+.app-sidebar-menu-primary.menu .menu-link:hover .menu-icon i {
+    color: #ff6550 !important;
+}
+:root {
+    --bs-primary: #ff6550;
+}
+
+.sector-advantages-manager {
+    border-radius: 1rem;
+}
+
+.sector-advantage-card {
+    border-color: #e6e9f2 !important;
+    border-radius: 1rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.sector-advantage-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0.75rem 1.5rem rgba(15, 25, 43, 0.08);
+    border-color: rgba(255, 101, 80, 0.35) !important;
+}
+
+.sector-advantage-upload__picker {
+    display: block;
+}
+
+.sector-advantage-upload__preview {
+    height: 160px;
+    overflow: hidden;
+    border-style: dashed !important;
+    border-width: 1.5px !important;
+}
+
+.sector-advantage-upload__preview img {
+    display: block;
+}
